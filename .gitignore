@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.mp4
+*.wav
+s_*.jpg
+st_*.jpg
+list.txt
